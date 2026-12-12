@@ -26,10 +26,27 @@ def home():
             </style>
         </head>
         <body>
-            <h1>Welcome to My Portfolio</h1>
-            <p>Hi, I'm Mohammad. I am a Software Engineering student learning DevOps.</p>
-            <p>I build things with Python, Docker, and Git.</p>
-        </body>
+		<h1>Welcome to My Portfolio</h1>
+		<p>Hi, I'm Mohammad. I am a Software Engineering student learning DevOps.</p>
+		<p>I build things with Python, Docker, and Git.</p>
+		<img
+			src=
+			"
+				https://roadmap.sh/roadmaps/devops.png
+			"
+			alt=
+			"
+				DevOps Roadmap _ a roap map for learning/practicing DevOps
+			"
+			style=
+			"
+				max-width: 100%;
+				height: auto;
+				border-radius: 8px;
+				margin-top: 20px;
+			"
+		>
+	</body>
     </html>
     """
 
