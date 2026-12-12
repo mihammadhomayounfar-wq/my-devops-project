@@ -3,7 +3,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def hello():
-    return "Hello DevOps! My name is Mohammad."
+    return "Auto-deploy is awesome!"
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
