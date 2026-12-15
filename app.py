@@ -8,28 +8,64 @@ def home():
         <head>
             <title>Mohammad Homayounfar</title>
             <style>
-                body {
+
+                body
+		{
                     font-family: Arial;
                     text-align: center;
                     margin-top: 50px;
                     background-color: #f4f4f4;
                 }
-                h1 { color: #333; }
-                p { color: #666; font-size: 18px; }
-                #roadmap-img {
-                    width: 33%;
-                    height: auto;
-                    border-radius: 8px;
-                    margin-top: 20px;
-                    display: block;
-                    margin-left: 0;
-                    margin-right: auto;
-                    cursor: pointer;
-                    transition: width 0.3s ease;
-                }
-                #roadmap-img.big {
-                    width: 66%;
-                }
+
+                h1
+		{
+			color: #333;
+		}
+
+                p
+		{
+			color: #666;
+			font-size: 18px;
+		}
+
+		#roadmap-frame
+		{
+			width:		24%;
+			height:		530px;
+			overflow-y:	auto;
+			direction:	ltr;
+
+			display:	block;
+			margin-left:	30px;
+			margin-right:	auto;
+			margin-top:	30px;
+
+			border:		3px solid #ccc;
+			border-radius:	8px;
+			background:	red;
+			cursor:		pointer;
+			transition:	width 0.3s ease;
+		}
+
+		#roadmap-frame.big
+		{
+			width:		85%;
+			height:		40%;
+
+			margin-left:	auto;
+			margin-right:	auto;
+			margin-top:	60px;
+		}
+
+		#roadmap-img
+		{
+			width: 100%;
+			height: auto;
+			display: block;
+			direction: ltr;
+		}
+
+
             </style>
         </head>
         <body>
@@ -38,12 +74,13 @@ def home():
             <p>I build things with Python, Docker, and Git.</p>
             <p>My DevOps Roadmap (click to enlarge):</p>
 
-            <img
-                id="roadmap-img"
-                src="https://roadmap.sh/roadmaps/devops.png"
-                alt="DevOps Roadmap"
-                onclick="this.classList.toggle('big')"
-            >
+		<div id="roadmap-frame" onclick="this.classList.toggle('big')">
+			<img
+				id="roadmap-img"
+				src="https://roadmap.sh/roadmaps/devops.png"
+				alt="DevOps Roadmap"
+			>
+		</div>
 
         </body>
     </html>
