@@ -117,19 +117,12 @@ def home():
 		<p>
 			<a href="https://my-devops-project-1.onrender.com" target="_blank">
 				Live Demo
-			</a></p>
-		<h2>Contact</h2>
-		<h3>email:
-		<p><a href="mailto:mihammadhomayounfar@gmail.com">
-					mihammadhomayounfar@gmail.com
-		</a></p>
-		</h3>
+			</a>
+		</p>
 		
-		<h3>GitHub
-		<p><a href="https://github.com/mihammadhomayounfar-wq" target="_blank">
-					https://github.com/mihammadhomayounfar-wq
-		</a></p>
-		</h3>
+		<h2>Contact</h2>
+		<p><strong>Email:</strong> <a href="mailto:mihammadhomayounfar@gmail.com">mihammadhomayounfar@gmail.com</a></p>
+		<p><strong>GitHub:</strong> <a href="https://github.com/mihammadhomayounfar-wq" target="_blank">github.com/mihammadhomayounfar-wq</a></p>
 		
         </body>
     </html>
